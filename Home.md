@@ -21,7 +21,7 @@ The main components of the code are the following:
 _makePatterns.cpp_ shows how to run all this.
 
 Note that a valid PatternElement is expected to contain a non-negative integer (i.e., the number that represents the pattern).
-Special values are implemented as negative integers and can be
-* DetectorSegmentationBase::invalid_pattern_element_  (-888, -888) : the hit is outside the segmentation range
-* PatternFormerBase::missing_element_ (-999, -999) : there was no hit at a specific site
+Special values are implemented in the class SpecialPatternElements.h as negative integers and can be
+* invalid_element_ (-888, -888) : the hit is outside the segmentation range
+* missing_element_ (-999, -999) : there was no hit at a specific site
 
